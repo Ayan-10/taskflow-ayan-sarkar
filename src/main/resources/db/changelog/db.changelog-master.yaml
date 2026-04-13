@@ -1,0 +1,8 @@
+databaseChangeLog:
+  # Base schema first, then deterministic local seed data.
+  - include:
+      file: db/changelog/changes/001_schema.sql
+      relativeToChangelogFile: false
+  - include:
+      file: db/changelog/changes/002_seed.sql
+      relativeToChangelogFile: false
